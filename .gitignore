@@ -1,0 +1,7 @@
+*.csv
+data_cache/*.csv
+__pycache__/
+.venv/
+logs/*.log
+*.pkl
+*.pth
